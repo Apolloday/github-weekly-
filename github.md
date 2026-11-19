@@ -513,3 +513,129 @@ This week 使用来源站点自己的滚动周口径，页面未提供精确起�
 AI 分析仅整理已提供的项目资料，未经实际安装与功能测试。
 
 <!-- weekly-report:2026-11-13:end -->
+
+
+<!-- weekly-report:2026-11-20:start -->
+## 2026-11-20｜云端周报 Top 8
+
+生成时间：2026-11-20T04:23:49+08:00（北京时间）  
+榜单抓取时间：2026-11-20T04:23:50+08:00  
+模式：DeepSeek / deepseek-flash 中文总结（根据官方简介及 README 节选）  
+候选范围：本次 GitHub Trending / This week 页面解析到的 13 个项目。
+
+按页面标注的周新增 Star 降序取前 8；来源：[GitHub 官方周榜](https://github.com/trending?since=weekly)。
+This week 使用来源站点自己的滚动周口径，页面未提供精确起止时刻；不自行假定为周一至今。
+本期是周榜候选范围内排名，不是 GitHub 全站全部仓库的增长排名。
+周增量来自榜单；累计 Star、语言和许可证等来自随后读取的仓库 API，采样时点不同。
+许可证为 GitHub 自动识别结果，多组件或模型的许可应另查原文件。
+
+| 排名 | 项目 | 周新增 Star | 当前累计 Star | 主要语言 | 许可证 |
+| --- | --- | ---: | ---: | --- | --- |
+| 1 | [GoogleChrome/modern-web-guidance-src](https://github.com/GoogleChrome/modern-web-guidance-src) | 7,257 | 9,074 | TypeScript | Apache-2.0 |
+| 2 | [dream-num/univer](https://github.com/dream-num/univer) | 6,840 | 30,416 | TypeScript | Apache-2.0 |
+| 3 | [meta/astryx](https://github.com/meta/astryx) | 6,250 | 30,902 | TypeScript | MIT |
+| 4 | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | 4,383 | 54,354 | Go | Apache-2.0 |
+| 5 | [we-promise/sure](https://github.com/we-promise/sure) | 3,866 | 16,674 | Ruby | AGPL-3.0 |
+| 6 | [backnotprop/plannotator](https://github.com/backnotprop/plannotator) | 3,290 | 13,634 | TypeScript | Apache-2.0 |
+| 7 | [tradermonty/claude-trading-skills](https://github.com/tradermonty/claude-trading-skills) | 3,242 | 7,219 | Python | MIT |
+| 8 | [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui) | 3,221 | 20,605 | TypeScript | MIT |
+
+### 1. GoogleChrome/modern-web-guidance-src
+
+- 维护方：GoogleChrome
+- 官方简介：Keep your coding agent up to date with the latest web best practices
+- 主要语言 / 许可：TypeScript / Apache-2.0
+- 周新增 Star：7,257；当前累计 Star：9,074
+- Fork：753；最近推送时间（UTC）：2026-11-19T19:38:04Z
+- 官方资料：[GoogleChrome/modern-web-guidance-src](https://github.com/GoogleChrome/modern-web-guidance-src)（含 README）
+- 中文用途与功能（AI）：Modern Web Guidance 的源码仓库，提供将现代 Web 平台最佳实践与浏览器兼容数据注入编码代理的技能内容，含编写、校准与评估代码；CLI 支持检索指南与扫描遗留模式。
+- 适用人群（AI）：使用 AI 编码代理的前端开发者与规范维护者
+- 使用条件或局限（AI）：CLI 安装需 Node.js 22+；仓库仅为源仓库，部分内容截断未确认。
+
+### 2. dream-num/univer
+
+- 维护方：dream-num
+- 官方简介：Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.
+- 主要语言 / 许可：TypeScript / Apache-2.0
+- 周新增 Star：6,840；当前累计 Star：30,416
+- Fork：2,748；最近推送时间（UTC）：2026-11-19T18:46:52Z
+- 官方资料：[dream-num/univer](https://github.com/dream-num/univer)（含 README）
+- 中文用途与功能（AI）：开源办公套件 SDK，以电子表格和文档编辑为基础，支持计算、协作与文件处理，可将编辑能力集成到自有产品或 AI 代理中，核心可扩展。
+- 适用人群（AI）：需要嵌入表格/文档编辑能力的应用开发者
+- 使用条件或局限（AI）：商业扩展与授权范围需查官方许可说明；资料截断未完全确认。
+
+### 3. meta/astryx
+
+- 维护方：meta
+- 官方简介：An open source design system that's fully customizable and agent ready
+- 主要语言 / 许可：TypeScript / MIT
+- 周新增 Star：6,250；当前累计 Star：30,902
+- Fork：2,420；最近推送时间（UTC）：2026-11-19T20:23:48Z
+- 官方资料：[meta/astryx](https://github.com/meta/astryx)（含 README）
+- 中文用途与功能（AI）：开源设计系统，提供 150+ 无障碍 React 组件、主题定制、暗色模式、模板与 CLI；基于 React 19 与 StyleX，组件可组合并支持 swizzle 导出源码。
+- 适用人群（AI）：构建 React 界面并需统一设计系统的前端团队
+- 使用条件或局限（AI）：当前处于 Beta；依赖 React 19 及以上，需按文档完成初始配置。
+
+### 4. alibaba/open-code-review
+
+- 维护方：alibaba
+- 官方简介：Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible.
+- 主要语言 / 许可：Go / Apache-2.0
+- 周新增 Star：4,383；当前累计 Star：54,354
+- Fork：4,500；最近推送时间（UTC）：2026-11-19T12:28:52Z
+- 官方资料：[alibaba/open-code-review](https://github.com/alibaba/open-code-review)（含 README）
+- 中文用途与功能（AI）：AI 代码评审 CLI，混合确定性流水线与 LLM 代理，读取 Git diff 生成行级评审意见，可扫描整文件；内置多语言规则集，兼容 OpenAI 与 Anthropic 模型。
+- 适用人群（AI）：需自动化代码评审的研发团队与开发者
+- 使用条件或局限（AI）：需配置模型端点；README 中基准数据为项目自述，未独立验证。
+
+### 5. we-promise/sure
+
+- 维护方：we-promise
+- 官方简介：The personal finance app for everyone (by everyone)
+- 主要语言 / 许可：Ruby / AGPL-3.0
+- 周新增 Star：3,866；当前累计 Star：16,674
+- Fork：1,474；最近推送时间（UTC）：2026-11-19T20:15:13Z
+- 官方资料：[we-promise/sure](https://github.com/we-promise/sure)（含 README）
+- 中文用途与功能（AI）：个人财务管理应用，支持现金流、净资产、支出等看板及 AI 助手问答；为 Maybe Finance 的社区维护分支，可用 Docker 自托管，支持浏览器、桌面、移动端与 API。
+- 适用人群（AI）：希望自托管记账与财富管理的个人用户
+- 使用条件或局限（AI）：社区分支，README 提到存在性能问题；自托管需按 Docker 指南部署。
+
+### 6. backnotprop/plannotator
+
+- 维护方：backnotprop
+- 官方简介：The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click. 
+- 主要语言 / 许可：TypeScript / Apache-2.0
+- 周新增 Star：3,290；当前累计 Star：13,634
+- Fork：1,378；最近推送时间（UTC）：2026-11-19T20:15:09Z
+- 官方资料：[backnotprop/plannotator](https://github.com/backnotprop/plannotator)（含 README）
+- 中文用途与功能（AI）：面向 AI 编码代理的本地浏览器评审界面，可标注计划、文档、HTML 与代码差异并一键回传反馈；支持多种代理，含 Inbox、代码评审与引导式评审。
+- 适用人群（AI）：使用编码代理并需人工审阅反馈的开发者
+- 使用条件或局限（AI）：需通过插件/钩子接入所支持的代理；具体兼容范围以文档为准。
+
+### 7. tradermonty/claude-trading-skills
+
+- 维护方：tradermonty
+- 官方简介：Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.
+- 主要语言 / 许可：Python / MIT
+- 周新增 Star：3,242；当前累计 Star：7,219
+- Fork：1,456；最近推送时间（UTC）：2026-11-19T16:01:27Z
+- 官方资料：[tradermonty/claude-trading-skills](https://github.com/tradermonty/claude-trading-skills)（含 README）
+- 中文用途与功能（AI）：基于 Claude Skills 的交易流程工具包，提供市场分析、技术图表、经济日历、筛选器与交易策略开发等工作流，强调复盘、风险管理与交易日志。
+- 适用人群（AI）：时间有限的个人投资者与波段交易者
+- 使用条件或局限（AI）：仅用于教育与流程改进，不构成投资建议；部分工作流需第三方数据 API。
+
+### 8. ag-ui-protocol/ag-ui
+
+- 维护方：ag-ui-protocol
+- 官方简介：AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.
+- 主要语言 / 许可：TypeScript / MIT
+- 周新增 Star：3,221；当前累计 Star：20,605
+- Fork：2,122；最近推送时间（UTC）：2026-11-19T20:05:23Z
+- 官方资料：[ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui)（含 README）
+- 中文用途与功能（AI）：开放的事件式协议，标准化 AI 代理与前端应用的连接，支持流式输出、生成式 UI、共享状态、人机协作与子代理，并提供 TypeScript、Python、.NET SDK。
+- 适用人群（AI）：将 AI 代理集成到前端应用的开发者
+- 使用条件或局限（AI）：需按各代理框架接入；文档链接与示例需自行查阅，未验证。
+
+AI 分析仅整理已提供的项目资料，未经实际安装与功能测试。
+
+<!-- weekly-report:2026-11-20:end -->
