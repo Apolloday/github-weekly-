@@ -639,3 +639,129 @@ This week 使用来源站点自己的滚动周口径，页面未提供精确起�
 AI 分析仅整理已提供的项目资料，未经实际安装与功能测试。
 
 <!-- weekly-report:2026-11-20:end -->
+
+
+<!-- weekly-report:2026-11-27:start -->
+## 2026-11-27｜云端周报 Top 8
+
+生成时间：2026-11-27T05:18:40+08:00（北京时间）  
+榜单抓取时间：2026-11-27T05:18:41+08:00  
+模式：DeepSeek / deepseek-flash 中文总结（根据官方简介及 README 节选）  
+候选范围：本次 GitHub Trending / This week 页面解析到的 15 个项目。
+
+按页面标注的周新增 Star 降序取前 8；来源：[GitHub 官方周榜](https://github.com/trending?since=weekly)。
+This week 使用来源站点自己的滚动周口径，页面未提供精确起止时刻；不自行假定为周一至今。
+本期是周榜候选范围内排名，不是 GitHub 全站全部仓库的增长排名。
+周增量来自榜单；累计 Star、语言和许可证等来自随后读取的仓库 API，采样时点不同。
+许可证为 GitHub 自动识别结果，多组件或模型的许可应另查原文件。
+
+| 排名 | 项目 | 周新增 Star | 当前累计 Star | 主要语言 | 许可证 |
+| --- | --- | ---: | ---: | --- | --- |
+| 1 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | 5,302 | 75,669 | Python | MIT |
+| 2 | [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) | 3,048 | 11,475 | Python | MIT |
+| 3 | [meta/astryx](https://github.com/meta/astryx) | 2,635 | 33,322 | TypeScript | MIT |
+| 4 | [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) | 2,616 | 13,251 | TypeScript | Apache-2.0 |
+| 5 | [dream-num/univer](https://github.com/dream-num/univer) | 2,319 | 31,955 | TypeScript | Apache-2.0 |
+| 6 | [GoogleChrome/modern-web-guidance-src](https://github.com/GoogleChrome/modern-web-guidance-src) | 2,309 | 11,237 | TypeScript | Apache-2.0 |
+| 7 | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | 2,259 | 56,625 | Go | Apache-2.0 |
+| 8 | [backnotprop/plannotator](https://github.com/backnotprop/plannotator) | 1,764 | 15,234 | TypeScript | Apache-2.0 |
+
+### 1. mvanhorn/last30days-skill
+
+- 维护方：mvanhorn
+- 官方简介：AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary
+- 主要语言 / 许可：Python / MIT
+- 周新增 Star：5,302；当前累计 Star：75,669
+- Fork：6,672；最近推送时间（UTC）：2026-11-26T21:14:17Z
+- 官方资料：[mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)（含 README）
+- 中文用途与功能（AI）：面向AI代理的技能，可并行检索Reddit、X、YouTube、HN、Polymarket、GitHub等平台近30天内容，按点赞、投票和资金信号排序，再由AI代理综合成摘要。
+- 适用人群（AI）：需快速跟踪人物、公司或话题近期动态的研究者、销售和内容从业者。
+- 使用条件或局限（AI）：X、YouTube、TikTok等源需配置API密钥或浏览器会话；资料未确认数据完整性与准确性保证。
+
+### 2. kajisho5/ffmpeg-skill
+
+- 维护方：kajisho5
+- 官方简介：Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.
+- 主要语言 / 许可：Python / MIT
+- 周新增 Star：3,048；当前累计 Star：11,475
+- Fork：960；最近推送时间（UTC）：2026-11-26T20:45:18Z
+- 官方资料：[kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill)（含 README）
+- 中文用途与功能（AI）：本地视频编辑技能，提供42个FFmpeg工具及MCP服务器，支持剪辑、字幕、重构图、响度归一和平台导出，并生成审阅页面给编码代理使用。
+- 适用人群（AI）：用Claude Code、Cursor、Codex等代理处理本地视频的创作者和开发者。
+- 使用条件或局限（AI）：依赖本地FFmpeg环境与指定版本；资料未说明各工具稳定性差异之外的具体限制。
+
+### 3. meta/astryx
+
+- 维护方：meta
+- 官方简介：An open source design system that's fully customizable and agent ready
+- 主要语言 / 许可：TypeScript / MIT
+- 周新增 Star：2,635；当前累计 Star：33,322
+- Fork：2,601；最近推送时间（UTC）：2026-11-26T20:11:54Z
+- 官方资料：[meta/astryx](https://github.com/meta/astryx)（含 README）
+- 中文用途与功能（AI）：开源设计系统，提供150多个可访问React组件、主题定制、暗色模式和CLI，基于React 19与StyleX，支持className覆盖和组件源码导出。
+- 适用人群（AI）：构建React界面并希望统一设计与AI辅助开发的前端团队。
+- 使用条件或局限（AI）：当前为Beta，要求React 19以上；资料未确认长期兼容性与支持范围。
+
+### 4. google-labs-code/stitch-skills
+
+- 维护方：google-labs-code
+- 官方简介：A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.
+- 主要语言 / 许可：TypeScript / Apache-2.0
+- 周新增 Star：2,616；当前累计 Star：13,251
+- Fork：1,561；最近推送时间（UTC）：2026-11-24T21:51:04Z
+- 官方资料：[google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills)（含 README）
+- 中文用途与功能（AI）：面向Google Stitch的代理技能与插件集合，遵循Agent Skills标准，涵盖设计生成、代码转设计和构建等流程，可配合Stitch MCP服务器使用。
+- 适用人群（AI）：使用Codex、Gemini CLI、Claude Code、Cursor等代理做设计工作流的开发者。
+- 使用条件或局限（AI）：必须先配置Stitch MCP服务器及凭证；选择性安装需自行处理技能间依赖。
+
+### 5. dream-num/univer
+
+- 维护方：dream-num
+- 官方简介：Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.
+- 主要语言 / 许可：TypeScript / Apache-2.0
+- 周新增 Star：2,319；当前累计 Star：31,955
+- Fork：2,872；最近推送时间（UTC）：2026-11-26T13:47:28Z
+- 官方资料：[dream-num/univer](https://github.com/dream-num/univer)（含 README）
+- 中文用途与功能（AI）：开源办公文档SDK，提供电子表格和文档编辑、计算、协作与文件处理能力，含扩展架构、Facade API和事件机制，便于嵌入产品或对接AI代理。
+- 适用人群（AI）：需要在自有产品中集成表格或文档编辑能力的开发团队。
+- 使用条件或局限（AI）：部分能力属商业扩展，开源与商业范围需查阅文档；资料未给出性能保证。
+
+### 6. GoogleChrome/modern-web-guidance-src
+
+- 维护方：GoogleChrome
+- 官方简介：Keep your coding agent up to date with the latest web best practices
+- 主要语言 / 许可：TypeScript / Apache-2.0
+- 周新增 Star：2,309；当前累计 Star：11,237
+- Fork：842；最近推送时间（UTC）：2026-11-26T20:24:03Z
+- 官方资料：[GoogleChrome/modern-web-guidance-src](https://github.com/GoogleChrome/modern-web-guidance-src)（含 README）
+- 中文用途与功能（AI）：Modern Web Guidance的源码仓库，包含将现代Web平台最佳实践、浏览器兼容数据以技能形式注入编码代理的工具，支持搜索、检索指南和扫描遗留模式。
+- 适用人群（AI）：希望代理生成现代Web代码的前端开发者与工具维护者。
+- 使用条件或局限（AI）：安装需Node.js 22以上；本仓库为源码库，主用仓库另见其说明。
+
+### 7. alibaba/open-code-review
+
+- 维护方：alibaba
+- 官方简介：Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible.
+- 主要语言 / 许可：Go / Apache-2.0
+- 周新增 Star：2,259；当前累计 Star：56,625
+- Fork：4,683；最近推送时间（UTC）：2026-11-26T02:19:51Z
+- 官方资料：[alibaba/open-code-review](https://github.com/alibaba/open-code-review)（含 README）
+- 中文用途与功能（AI）：AI代码审查CLI，读取Git diff并由可配置LLM代理生成行级评论，内置多语言规则集覆盖空指针、线程安全、XSS和SQL注入，另支持整文件扫描。
+- 适用人群（AI）：需要自动化代码审查的研发团队和接入Claude Code、Codex、Cursor的开发者。
+- 使用条件或局限（AI）：需配置模型端点；资料称偏向精确率而召回率较低，基准结论以原文为准。
+
+### 8. backnotprop/plannotator
+
+- 维护方：backnotprop
+- 官方简介：The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click. 
+- 主要语言 / 许可：TypeScript / Apache-2.0
+- 周新增 Star：1,764；当前累计 Star：15,234
+- Fork：1,457；最近推送时间（UTC）：2026-11-26T20:55:55Z
+- 官方资料：[backnotprop/plannotator](https://github.com/backnotprop/plannotator)（含 README）
+- 中文用途与功能（AI）：本地浏览器审阅界面，可标注计划、规格、Markdown、HTML和代码差异，并将反馈一键发回Claude Code、Codex等编码代理，另提供Inbox汇总多代理待办。
+- 适用人群（AI）：使用多种编码代理并希望人工审阅和反馈闭环的开发者与团队。
+- 使用条件或局限（AI）：通过插件、钩子接入各代理，具体支持范围以文档为准；资料未确认离线或权限细节。
+
+AI 分析仅整理已提供的项目资料，未经实际安装与功能测试。
+
+<!-- weekly-report:2026-11-27:end -->
