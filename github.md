@@ -765,3 +765,129 @@ This week 使用来源站点自己的滚动周口径，页面未提供精确起�
 AI 分析仅整理已提供的项目资料，未经实际安装与功能测试。
 
 <!-- weekly-report:2026-11-27:end -->
+
+
+<!-- weekly-report:2026-12-04:start -->
+## 2026-12-04｜云端周报 Top 8
+
+生成时间：2026-12-04T15:42:45+08:00（北京时间）  
+榜单抓取时间：2026-12-04T15:42:47+08:00  
+模式：DeepSeek / deepseek-flash 中文总结（根据官方简介及 README 节选）  
+候选范围：本次 GitHub Trending / This week 页面解析到的 16 个项目。
+
+按页面标注的周新增 Star 降序取前 8；来源：[GitHub 官方周榜](https://github.com/trending?since=weekly)。
+This week 使用来源站点自己的滚动周口径，页面未提供精确起止时刻；不自行假定为周一至今。
+本期是周榜候选范围内排名，不是 GitHub 全站全部仓库的增长排名。
+周增量来自榜单；累计 Star、语言和许可证等来自随后读取的仓库 API，采样时点不同。
+许可证为 GitHub 自动识别结果，多组件或模型的许可应另查原文件。
+
+| 排名 | 项目 | 周新增 Star | 当前累计 Star | 主要语言 | 许可证 |
+| --- | --- | ---: | ---: | --- | --- |
+| 1 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | 4,623 | 80,408 | Python | MIT |
+| 2 | [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) | 2,852 | 16,280 | TypeScript | Apache-2.0 |
+| 3 | [n8n-io/nod](https://github.com/n8n-io/nod) | 2,652 | 6,634 | TypeScript | Apache-2.0 |
+| 4 | [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) | 2,577 | 14,106 | Python | MIT |
+| 5 | [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) | 2,175 | 56,165 | Shell | MIT |
+| 6 | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | 1,511 | 58,128 | Go | Apache-2.0 |
+| 7 | [meta/astryx](https://github.com/meta/astryx) | 1,409 | 34,807 | TypeScript | MIT |
+| 8 | [GoogleChrome/modern-web-guidance-src](https://github.com/GoogleChrome/modern-web-guidance-src) | 1,319 | 12,563 | TypeScript | Apache-2.0 |
+
+### 1. mvanhorn/last30days-skill
+
+- 维护方：mvanhorn
+- 官方简介：The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket &amp; 15+ sources.
+- 主要语言 / 许可：Python / MIT
+- 周新增 Star：4,623；当前累计 Star：80,408
+- Fork：7,427；最近推送时间（UTC）：2026-12-04T06:29:53Z
+- 官方资料：[mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)（含 README）
+- 中文用途与功能（AI）：面向AI代理的社交搜索技能，可并行检索Reddit、X、YouTube、TikTok、HN、Polymarket等来源，按互动数据评分并汇总成简报。
+- 适用人群（AI）：需要追踪近期社交舆论的AI代理用户
+- 使用条件或局限（AI）：部分来源需自备密钥或登录会话，需装于支持Agent Skills的代理
+
+### 2. google-labs-code/stitch-skills
+
+- 维护方：google-labs-code
+- 官方简介：A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.
+- 主要语言 / 许可：TypeScript / Apache-2.0
+- 周新增 Star：2,852；当前累计 Star：16,280
+- Fork：1,859；最近推送时间（UTC）：2026-12-03T16:46:19Z
+- 官方资料：[google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills)（含 README）
+- 中文用途与功能（AI）：面向Google Stitch的代理技能与插件集合，含16个技能、3个插件包，兼容多种编码代理，用于设计相关任务。
+- 适用人群（AI）：使用Stitch MCP的编码代理用户与设计开发者
+- 使用条件或局限（AI）：需配置Stitch MCP服务器和API密钥或OAuth，部分细节以仓库文档为准
+
+### 3. n8n-io/nod
+
+- 维护方：n8n-io
+- 官方简介：Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.
+- 主要语言 / 许可：TypeScript / Apache-2.0
+- 周新增 Star：2,652；当前累计 Star：6,634
+- Fork：950；最近推送时间（UTC）：2026-12-03T23:39:31Z
+- 官方资料：[n8n-io/nod](https://github.com/n8n-io/nod)（含 README）
+- 中文用途与功能（AI）：n8n推出的开源个人代理，可跨Gmail、日历、Slack、Notion及网页执行追发票、准备通话简报等任务，行动前请求确认。
+- 适用人群（AI）：希望本地运行个人助理的macOS/Windows用户
+- 使用条件或局限（AI）：部分系统为预览版，需ChatGPT订阅或AI密钥，资料称研究预览
+
+### 4. kajisho5/ffmpeg-skill
+
+- 维护方：kajisho5
+- 官方简介：Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.
+- 主要语言 / 许可：Python / MIT
+- 周新增 Star：2,577；当前累计 Star：14,106
+- Fork：1,106；最近推送时间（UTC）：2026-12-04T07:28:35Z
+- 官方资料：[kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill)（含 README）
+- 中文用途与功能（AI）：为编码代理提供本地视频编辑能力，含41个FFmpeg工具及MCP服务器，支持剪辑、字幕、重构图、响度与平台导出。
+- 适用人群（AI）：用Claude Code、Cursor、Codex剪辑视频的用户
+- 使用条件或局限（AI）：需本地FFmpeg环境，功能与兼容性以文档为准，部分工具仍在测试
+
+### 5. obsidianmd/obsidian-skills
+
+- 维护方：obsidianmd
+- 官方简介：Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.
+- 主要语言 / 许可：Shell / MIT
+- 周新增 Star：2,175；当前累计 Star：56,165
+- Fork：3,963；最近推送时间（UTC）：2026-11-26T17:50:16Z
+- 官方资料：[obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills)（含 README）
+- 中文用途与功能（AI）：教代理使用Obsidian及开放格式的技能集，涵盖Obsidian Markdown、Bases、JSON Canvas及CLI与无头同步等。
+- 适用人群（AI）：使用Obsidian并希望代理代编辑笔记的用户
+- 使用条件或局限（AI）：遵循Agent Skills规范，需对应代理支持；部分技能在云端环境不可用
+
+### 6. alibaba/open-code-review
+
+- 维护方：alibaba
+- 官方简介：Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible.
+- 主要语言 / 许可：Go / Apache-2.0
+- 周新增 Star：1,511；当前累计 Star：58,128
+- Fork：4,625；最近推送时间（UTC）：2026-12-04T05:30:21Z
+- 官方资料：[alibaba/open-code-review](https://github.com/alibaba/open-code-review)（含 README）
+- 中文用途与功能（AI）：阿里巴巴开源AI代码审查CLI，结合确定性流水线与LLM代理，读取Git差异生成行级评论，内置多语言规则并支持整文件扫描。
+- 适用人群（AI）：需要自动化代码审查的开发者与团队
+- 使用条件或局限（AI）：需配置兼容的模型端点，基准数据来自仓库，实际效果未确认
+
+### 7. meta/astryx
+
+- 维护方：meta
+- 官方简介：An open source design system that's fully customizable and agent ready
+- 主要语言 / 许可：TypeScript / MIT
+- 周新增 Star：1,409；当前累计 Star：34,807
+- Fork：2,710；最近推送时间（UTC）：2026-12-04T07:42:20Z
+- 官方资料：[meta/astryx](https://github.com/meta/astryx)（含 README）
+- 中文用途与功能（AI）：Meta开源设计系统，基于React 19与StyleX，提供150多个无障碍组件、主题、暗色模式和CLI，面向人机协作构建界面。
+- 适用人群（AI）：构建React界面的前端开发者与设计团队
+- 使用条件或局限（AI）：当前为Beta，需React 19+，样式可覆盖但内部基于StyleX
+
+### 8. GoogleChrome/modern-web-guidance-src
+
+- 维护方：GoogleChrome
+- 官方简介：Keep your coding agent up to date with the latest web best practices
+- 主要语言 / 许可：TypeScript / Apache-2.0
+- 周新增 Star：1,319；当前累计 Star：12,563
+- Fork：759；最近推送时间（UTC）：2026-12-03T16:20:50Z
+- 官方资料：[GoogleChrome/modern-web-guidance-src](https://github.com/GoogleChrome/modern-web-guidance-src)（含 README）
+- 中文用途与功能（AI）：Modern Web Guidance的来源仓库，提供面向编码代理的Web最佳实践技能，含搜索、检索指南与扫描旧模式的CLI。
+- 适用人群（AI）：希望代理采用现代Web API的前端开发者
+- 使用条件或局限（AI）：需Node.js 22以上，内容与来源以官方文档为准，不保证兼容性
+
+AI 分析仅整理已提供的项目资料，未经实际安装与功能测试。
+
+<!-- weekly-report:2026-12-04:end -->
