@@ -891,3 +891,129 @@ This week 使用来源站点自己的滚动周口径，页面未提供精确起�
 AI 分析仅整理已提供的项目资料，未经实际安装与功能测试。
 
 <!-- weekly-report:2026-12-04:end -->
+
+
+<!-- weekly-report:2026-12-11:start -->
+## 2026-12-11｜云端周报 Top 8
+
+生成时间：2026-12-11T13:41:37+08:00（北京时间）  
+榜单抓取时间：2026-12-11T13:41:39+08:00  
+模式：DeepSeek / deepseek-flash 中文总结（根据官方简介及 README 节选）  
+候选范围：本次 GitHub Trending / This week 页面解析到的 19 个项目。
+
+按页面标注的周新增 Star 降序取前 8；来源：[GitHub 官方周榜](https://github.com/trending?since=weekly)。
+This week 使用来源站点自己的滚动周口径，页面未提供精确起止时刻；不自行假定为周一至今。
+本期是周榜候选范围内排名，不是 GitHub 全站全部仓库的增长排名。
+周增量来自榜单；累计 Star、语言和许可证等来自随后读取的仓库 API，采样时点不同。
+许可证为 GitHub 自动识别结果，多组件或模型的许可应另查原文件。
+
+| 排名 | 项目 | 周新增 Star | 当前累计 Star | 主要语言 | 许可证 |
+| --- | --- | ---: | ---: | --- | --- |
+| 1 | [stablyai/orca](https://github.com/stablyai/orca) | 18,651 | 173,617 | TypeScript | MIT |
+| 2 | [Niko1221/Strata](https://github.com/Niko1221/Strata) | 9,398 | 60,007 | C++ | MIT |
+| 3 | [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | 6,790 | 138,817 | 未标注 | MIT |
+| 4 | [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | 6,347 | 16,770 | Rust | Apache-2.0 |
+| 5 | [thesysdev/openui](https://github.com/thesysdev/openui) | 5,893 | 22,515 | TypeScript | MIT |
+| 6 | [tt-a1i/archify](https://github.com/tt-a1i/archify) | 4,584 | 107,569 | JavaScript | Apache-2.0 |
+| 7 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | 3,337 | 10,721 | Python | Apache-2.0 |
+| 8 | [andrewyng/openworker](https://github.com/andrewyng/openworker) | 2,909 | 22,955 | Python | MIT |
+
+### 1. stablyai/orca
+
+- 维护方：stablyai
+- 官方简介：Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
+- 主要语言 / 许可：TypeScript / MIT
+- 周新增 Star：18,651；当前累计 Star：173,617
+- Fork：11,157；最近推送时间（UTC）：2026-12-11T05:41:27Z
+- 官方资料：[stablyai/orca](https://github.com/stablyai/orca)（含 README）
+- 中文用途与功能（AI）：开源桌面与移动端代理 IDE，可运行自有的 Claude Code、Codex 等机器人，支持聊天与终端切换、多代理编排、远程或 SSH 运行及移动端通知。
+- 适用人群（AI）：希望统一管理多 AI 编码代理的开发者与团队
+- 使用条件或局限（AI）：需自行提供 Claude Code、Codex 等订阅或模型；部分托管/移动功能依赖外部服务。
+
+### 2. Niko1221/Strata
+
+- 维护方：Niko1221
+- 官方简介：Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.
+- 主要语言 / 许可：C++ / MIT
+- 周新增 Star：9,398；当前累计 Star：60,007
+- Fork：6,930；最近推送时间（UTC）：2026-12-10T04:19:13Z
+- 官方资料：[Niko1221/Strata](https://github.com/Niko1221/Strata)（含 README）
+- 中文用途与功能（AI）：面向消费级硬件的本地大模型推理引擎，提供 Windows、Linux、macOS 一键安装，支持 Intel、AMD、NVIDIA 和 Apple 硬件，可本地聊天、写代码与处理图像。
+- 适用人群（AI）：想在个人电脑上本地运行大模型的用户
+- 使用条件或局限（AI）：需按显卡或内存选择相应模型包，功能以 README 列出的模型为准。
+
+### 3. VoltAgent/awesome-design-md
+
+- 维护方：VoltAgent
+- 官方简介：A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.
+- 主要语言 / 许可：未标注 / MIT
+- 周新增 Star：6,790；当前累计 Star：138,817
+- Fork：15,128；最近推送时间（UTC）：2026-12-06T17:23:54Z
+- 官方资料：[VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md)（含 README）
+- 中文用途与功能（AI）：收集从知名开发者网站提取的 DESIGN.md 设计系统文档，放入项目后可供 AI 编码代理参考，生成风格一致的 UI。
+- 适用人群（AI）：使用 AI 代理生成前端界面的开发者与设计师
+- 使用条件或局限（AI）：仅为设计文档集合，不保证生成效果；具体数量与内容以仓库为准。
+
+### 4. magnitudedev/magnitude
+
+- 维护方：magnitudedev
+- 官方简介：Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.
+- 主要语言 / 许可：Rust / Apache-2.0
+- 周新增 Star：6,347；当前累计 Star：16,770
+- Fork：1,424；最近推送时间（UTC）：2026-12-11T05:33:55Z
+- 官方资料：[magnitudedev/magnitude](https://github.com/magnitudedev/magnitude)（含 README）
+- 中文用途与功能（AI）：开源推理引擎，将模型分布在 GPU、内存和 SSD 上，使普通 Mac 和 PC 也能运行大模型，支持 Apple Silicon、NVIDIA、AMD、Intel 或纯 CPU，并可连接常用代理。
+- 适用人群（AI）：希望在本地运行大模型并接入 AI 代理的用户
+- 使用条件或局限（AI）：需下载安装包或使用 CLI/Docker；性能取决于硬件与模型，未提供通用性能保证。
+
+### 5. thesysdev/openui
+
+- 维护方：thesysdev
+- 官方简介：The Open Standard for Generative UI
+- 主要语言 / 许可：TypeScript / MIT
+- 周新增 Star：5,893；当前累计 Star：22,515
+- Fork：1,750；最近推送时间（UTC）：2026-12-11T02:15:05Z
+- 官方资料：[thesysdev/openui](https://github.com/thesysdev/openui)（含 README）
+- 中文用途与功能（AI）：面向生成式 UI 的开源全栈框架，围绕紧凑的 OpenUI Lang 流式语言，提供 React、Vue、Svelte、Angular、SwiftUI 等运行时，并可将输出渲染为 Slack 等平台的原生交互消息。
+- 适用人群（AI）：构建 AI 生成界面与聊天交互应用的开发者
+- 使用条件或局限（AI）：需集成对应运行时；各框架支持程度与包细节需查阅文档。
+
+### 6. tt-a1i/archify
+
+- 维护方：tt-a1i
+- 官方简介：Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.
+- 主要语言 / 许可：JavaScript / Apache-2.0
+- 周新增 Star：4,584；当前累计 Star：107,569
+- Fork：7,444；最近推送时间（UTC）：2026-12-11T05:18:24Z
+- 官方资料：[tt-a1i/archify](https://github.com/tt-a1i/archify)（含 README）
+- 中文用途与功能（AI）：AI 代理技能，可将想法、计划或代码库转成交互式图表或单页答案，支持 10 种图表、架构诊断、故事视频和 PR 走查，并生成可分享的 HTML。
+- 适用人群（AI）：使用 Claude Code、Codex、Cursor 等代理的开发者与创作者
+- 使用条件或局限（AI）：需在支持的 AI 代理中安装使用；第三方在线服务和付费计划由相应提供方运营。
+
+### 7. BitterSecurity/Decepticon
+
+- 维护方：BitterSecurity
+- 官方简介：Autonomous Hacking Agent for Red Team
+- 主要语言 / 许可：Python / Apache-2.0
+- 周新增 Star：3,337；当前累计 Star：10,721
+- Fork：1,973；最近推送时间（UTC）：2026-12-09T07:36:23Z
+- 官方资料：[BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)（含 README）
+- 中文用途与功能（AI）：面向红队的自主黑客代理 CLI，通过 Docker Compose 启动本地服务，整合终端、浏览器、Ghidra、BloodHound 等工具，并提供自托管 Web 工作区。
+- 适用人群（AI）：从事授权安全测试与红队工作的安全人员
+- 使用条件或局限（AI）：需 Docker 与 Compose v2；仅限合法授权场景，项目正迁移至 Rust。
+
+### 8. andrewyng/openworker
+
+- 维护方：andrewyng
+- 官方简介：官方未填写简介
+- 主要语言 / 许可：Python / MIT
+- 周新增 Star：2,909；当前累计 Star：22,955
+- Fork：3,383；最近推送时间（UTC）：2026-12-10T01:13:08Z
+- 官方资料：[andrewyng/openworker](https://github.com/andrewyng/openworker)（含 README）
+- 中文用途与功能（AI）：日常工作的桌面 AI 代理应用，可研究、写作、审代码并跨工具执行任务；同时提供 harness SDK，供开发者在自有应用中集成代理循环、工具调用、审批与流式会话。
+- 适用人群（AI）：希望用桌面 AI 代理处理日常工作或构建代理应用的用户与开发者
+- 使用条件或局限（AI）：桌面应用处于公开测试；Windows 构建尚未代码签名，可能触发 SmartScreen 警告。
+
+AI 分析仅整理已提供的项目资料，未经实际安装与功能测试。
+
+<!-- weekly-report:2026-12-11:end -->
